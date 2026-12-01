@@ -73,6 +73,7 @@
     "8068452ac7cb": "In Passing",
     "80692a1db1a2": "Restrained",
     "80fd15bafcb7": "Contemplation",
+    "813e9479a341": "Architectural Pathway",
     "84c1f3e42e76": "Unlimited Vision",
     "8add7c70d0c4": "Residual",
     "8b2acdf3df33": "Defiant",
@@ -2260,6 +2261,10 @@
     "80fd15bafcb7": [
       "Stairs",
       "Door"
+    ],
+    "813e9479a341": [
+      "B&W",
+      "Street"
     ],
     "84c1f3e42e76": [
       "Architecture"
