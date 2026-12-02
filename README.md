@@ -18,7 +18,7 @@ You don't need to edit it by hand. The phone editor app
 {
   "titles":      { "<photo id>": "Title" },
   "order":       ["<photo id>", "..."],
-  "collections": [{ "name": "Series", "photos": ["<photo id>", "..."] }],
+  "collections": [{ "name": "Series", "photos": ["<photo id>", "..."], "top": ["<photo id>", "..."] }],
   "highlights":  ["<photo id>", "..."],
   "tags":        ["Street", "..."],
   "photo_tags":  { "<photo id>": ["Street", "..."] },
@@ -37,6 +37,9 @@ You don't need to edit it by hand. The phone editor app
 - `order`: the **Work page** order. Photos not listed yet come first.
 - `collections`: named series, each with its photos in order (the first is
   the cover on the Collections page). A photo is in at most one collection.
+  `top` (optional): up to 5 of the collection's photos, its favorites, in
+  the order picked ("Top 5" in the editor). They're shown on every share
+  page in the collection.
 - `highlights`: the **Home page** photos and slideshow, in this order.
 - `tags`: the tag library. `photo_tags` may only use names from it. Tags
   are private: used for search-engine keywords, not shown on the page.
