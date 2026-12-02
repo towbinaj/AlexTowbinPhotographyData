@@ -23,6 +23,7 @@
     "372f85a9d7de": "Homeward",
     "3926d8032563": "Interrupted",
     "3a54b3dfef20": "Rebirth",
+    "3d0a28dd995d": "Accidental Shrine",
     "3e874f963204": "Braveheart",
     "3fd3b14db796": "Power",
     "4017fe6a8cdf": "Passage",
@@ -2141,6 +2142,11 @@
     "3a54b3dfef20": [
       "Street",
       "Graffiti"
+    ],
+    "3d0a28dd995d": [
+      "Graffiti",
+      "Street",
+      "Decay"
     ],
     "3e874f963204": [
       "Graffiti"
