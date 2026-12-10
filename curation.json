@@ -132,6 +132,7 @@
     "d164885da2de": "Motionless",
     "d2635793a485": "Quietly Inhabited",
     "d320dc6cdfd6": "Progress",
+    "d43cba57d60f": "Weathered Grace",
     "dbd66afa63e6": "Unknowable",
     "dc35b0b147ec": "Resilience",
     "ddef2e87b9d3": "Projected Opening",
@@ -2457,6 +2458,10 @@
     ],
     "d320dc6cdfd6": [
       "Nature"
+    ],
+    "d43cba57d60f": [
+      "Street",
+      "Graffiti"
     ],
     "dbd66afa63e6": [
       "Door"
