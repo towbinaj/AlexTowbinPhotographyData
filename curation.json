@@ -12,6 +12,7 @@
     "1245df26c9db": "Tensions",
     "15d03e55cbc4": "Remnants",
     "19b9671af6b9": "Temporary Architecture",
+    "1d0ad5a6b0d5": "Assemble",
     "1d94b58debf3": "Destruction Becomes Creation",
     "1f60af8db0ef": "Renew",
     "24baec42e02b": "Speed",
@@ -1959,7 +1960,8 @@
     "eae65105981f",
     "6fd26462df17",
     "bb8fad08af06",
-    "cba9399d4bb2"
+    "cba9399d4bb2",
+    "1d0ad5a6b0d5"
   ],
   "tags": [
     "Bicycle",
@@ -2017,6 +2019,10 @@
     "19b9671af6b9": [
       "Architecture",
       "Shadow"
+    ],
+    "1d0ad5a6b0d5": [
+      "Graffiti",
+      "Street"
     ],
     "1d94b58debf3": [
       "Graffiti",
