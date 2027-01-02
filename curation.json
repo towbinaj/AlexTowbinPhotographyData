@@ -2030,6 +2030,9 @@
       "Stairs",
       "Architecture"
     ],
+    "0a855dd32b85": [
+      "B&W"
+    ],
     "0b1674da6954": [
       "Nature"
     ],
@@ -2073,6 +2076,9 @@
     ],
     "1f60af8db0ef": [
       "Decay"
+    ],
+    "20855711bf10": [
+      "B&W"
     ],
     "24baec42e02b": [
       "Nature",
@@ -2172,6 +2178,9 @@
       "Bicycle",
       "Street"
     ],
+    "51fa31425f61": [
+      "B&W"
+    ],
     "5233ff1be6d6": [
       "Nature"
     ],
@@ -2193,6 +2202,9 @@
     ],
     "5802f19db43b": [
       "Street"
+    ],
+    "58812ac31716": [
+      "B&W"
     ],
     "5afde3994812": [
       "Street"
@@ -2392,6 +2404,9 @@
       "Door",
       "Street"
     ],
+    "a6d313fce755": [
+      "B&W"
+    ],
     "a7009b8674db": [
       "Street",
       "Nature",
@@ -2419,6 +2434,9 @@
     "aa7df4fd8e03": [
       "Street",
       "Architecture"
+    ],
+    "aaa5d6801500": [
+      "B&W"
     ],
     "aad65cfe580b": [
       "B&W",
@@ -2457,6 +2475,9 @@
       "B&W",
       "Street",
       "Bicycle"
+    ],
+    "b98c4564b0f7": [
+      "B&W"
     ],
     "bb8fad08af06": [
       "Graffiti",
@@ -2554,6 +2575,9 @@
     "d320dc6cdfd6": [
       "Nature"
     ],
+    "d353ed8feaf9": [
+      "B&W"
+    ],
     "d43cba57d60f": [
       "Street",
       "Graffiti"
@@ -2570,6 +2594,9 @@
       "Bicycle",
       "Street"
     ],
+    "dc70327c86d6": [
+      "B&W"
+    ],
     "ddef2e87b9d3": [
       "Street"
     ],
@@ -2582,6 +2609,9 @@
     "e3d21b510e09": [
       "Street",
       "Graffiti"
+    ],
+    "e7e61815c885": [
+      "B&W"
     ],
     "e829de9da70d": [
       "B&W",
@@ -2640,6 +2670,9 @@
     "feb5f7e8f278": [
       "Architecture",
       "Window"
+    ],
+    "ffed9bdd248e": [
+      "B&W"
     ]
   },
   "locations": {
